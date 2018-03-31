@@ -21,7 +21,7 @@ This example uses sigmoid:
 
 ![sigmoid](https://wikimedia.org/api/rest_v1/media/math/render/svg/9537e778e229470d85a68ee0b099c08298a1a3f6)
 
-![dsigmoid](https://raw.githubusercontent.com/wiki/mbarneyjr/multilayerperceptron-js/dsigmoid.png)
+![dsigmoid](https://raw.githubusercontent.com/wiki/mbarneyjr/multilayerperceptron-js/CodeCogsEqn.png)
 
 Once you have your activation functions created, adding a layer requires specifying the desired number of neurons in each layer and the activation of each function, like this:
 
